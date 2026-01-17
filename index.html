@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NBA Magic Pyramid</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./src/styles.css" />
+
+    <!-- React & ReactDOM -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <!-- Babel for JSX -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            gold: '#C9082A',
+                            dark: '#1A1A1A',
+                            accent: '#FDB927',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- HTML-to-Image & jsPDF globals (via CDN that exposes globals) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html-to-image/1.11.11/html-to-image.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body class="bg-slate-950 text-white min-h-screen">
+    <div id="root"></div>
+
+    <!-- App Scripts (Loaded in order) -->
+    <script type="text/babel" src="./src/data/players.js"></script>
+    <script type="text/babel" src="./src/utils/export.js"></script>
+    <script type="text/babel" src="./src/components/PlayerSelector.js"></script>
+    <script type="text/babel" src="./src/components/PlayerSlot.js"></script>
+    <script type="text/babel" src="./src/components/TierRow.js"></script>
+    <script type="text/babel" src="./src/components/Pyramid.js"></script>
+    <script type="text/babel" src="./src/main.js"></script>
+</body>
+
+</html>

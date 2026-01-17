@@ -1,0 +1,39 @@
+/* Global Styles */
+body {
+    background: radial-gradient(circle at top center, #1e293b, #020617);
+    color: #f8fafc;
+}
+
+.glass-panel {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.glass-input {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.glass-input:focus {
+    outline: none;
+    border-color: #FDB927;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* Pyramid grid layout helper */
+.pyramid-level {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Print/Export specific */
+.export-container {
+    background: radial-gradient(circle at top center, #1e293b, #020617); /* replicate body bg for image */
+    padding: 40px;
+    border-radius: 20px;
+}
